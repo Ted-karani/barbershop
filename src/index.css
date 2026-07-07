@@ -412,7 +412,7 @@
     section{padding:64px 5vw;}
     .service-row{flex-direction:column;align-items:flex-start;gap:14px;}
     .service-right{width:100%;justify-content:space-between;}
-    .testimonial-slide p{font-size:1.2rem;}
+    .testimonial-slide p{font-size:1.2rem;}}
   /* ================================ */
   /* ===== ADMIN PANEL (PREVIEW) ===== */
   /* ================================ */
